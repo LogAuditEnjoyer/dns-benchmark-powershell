@@ -74,6 +74,3 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 - Some resolvers don’t reply to **ping (ICMP)** but still answer DNS—use the script output, not ping.
 - Results can vary due to **anycast routing** and caching. Run 3–5 times and compare averages.
 - If many resolvers show `FAIL`, check firewall/VPN/corporate network DNS restrictions.
-
-## License (optional)
-MIT is a good default for small scripts. Add a `LICENSE` file if you want it open-source.
